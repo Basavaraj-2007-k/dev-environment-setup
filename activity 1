@@ -1,0 +1,5 @@
+The **C/C++ extension in Visual Studio Code** helps developers write 
+and manage C programs easily. To install it, open VS Code and click on the **Extensions*
+* icon from the left-side menu. Search for **“C/C++”** and select the extension provided by *
+
+*Microsoft**. Click **Install** to download and add the extension to VS Code. After installation, it provides features such as syntax highlighting, IntelliSense, code completion, error detection, debugging, and code navigation. A C compiler such as **GCC** is also required to compile and run C programs. Overall, the C/C++ extension makes C programming easier and more efficient in VS Code.
